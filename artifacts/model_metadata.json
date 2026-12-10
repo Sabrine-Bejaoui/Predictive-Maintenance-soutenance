@@ -1,0 +1,46 @@
+{
+  "model_name": "Random Forest",
+  "strategy": "class_weight",
+  "threshold": 0.26099898989898973,
+  "best_params": {
+    "modele__max_depth": null,
+    "modele__min_samples_leaf": 1,
+    "selection__k": 8
+  },
+  "feature_columns": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "numeric_features": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "categorical_features": [
+    "Type"
+  ],
+  "training_rows": 8000,
+  "test_rows": 2000,
+  "random_state": 42,
+  "cv_folds": 5,
+  "sklearn_version": "1.9.1",
+  "imblearn_version": "0.14.2",
+  "artifact_metrics": {
+    "accuracy": 0.962,
+    "precision": 0.4666666666666667,
+    "recall": 0.8235294117647058,
+    "f1": 0.5957446808510638,
+    "f2": 0.7142857142857143,
+    "tn": 1868,
+    "fp": 64,
+    "fn": 12,
+    "tp": 56
+  },
+  "reproducibility_note": "Modèle retenu selon le F1 hors-fold calculé sur le train. Le seuil est déterminé sans utiliser le jeu de test."
+}
